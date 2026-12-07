@@ -1,4 +1,10 @@
+<div align="center">
+
+<img src="./assets/brew-coffee-studio-header.svg" alt="HandleVault Brew & Coffee Studio Banner" width="100%" />
+
 # HandleVault Brew & Coffee Studio
+
+</div>
 
 A 100% static, zero-server coffee & meryenda web app built into a single clean `index.html`—no backend, no service workers, and no external tracking widgets.
 
@@ -27,34 +33,3 @@ Open `index.html` directly in any modern browser. Everything runs client-side wi
 ```bash
 chmod +x serve.sh
 ./serve.sh        # Serves on http://localhost:3000 (or pass a port: ./serve.sh 8080)
-```
-
-### Option 3: Vite dev & production build
-```bash
-npm install
-npm run dev       # Starts local Vite server on port 3000
-npm run build     # Outputs static bundle to dist/
-```
-
-## Repository Structure
-
-```text
-.
-├── index.html      # Complete single-file static application
-├── serve.sh        # Bash helper to preview locally on static HTTP
-├── LICENSE         # MIT License
-├── README.md       # Project documentation
-├── .nojekyll       # Ensures clean static serving on GitHub Pages
-├── .gitignore      # Standard Node / build / env ignores
-├── package.json    # Optional Vite build & TypeScript check scripts
-└── vite.config.ts  # Vite static build configuration
-```
-
-## Support
-
-- Tip Jar: [https://ko-fi.com/handlevaultofficial](https://ko-fi.com/handlevaultofficial)
-- Shop: [https://ko-fi.com/handlevaultofficial/shop](https://ko-fi.com/handlevaultofficial/shop)
-
-## License
-
-Released under the [MIT License](LICENSE).
