@@ -4,6 +4,8 @@
 
 # HandleVault Brew & Coffee Studio
 
+**[Open Live View](https://handlevault-official.github.io/brew-coffee-studio/)** — `handlevault-official.github.io/brew-coffee-studio/`
+
 </div>
 
 A 100% static, zero-server coffee & meryenda web app built into a single clean `index.html`—no backend, no service workers, and no external tracking widgets.
