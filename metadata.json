@@ -1,0 +1,6 @@
+{
+  "name": "HandleVault Brew & Coffee Studio",
+  "description": "A static brew calculator, coffee & meryenda pairing guide, caffeine tracker, and wellness companion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
